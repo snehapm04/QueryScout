@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+fastmcp
+playwright
+python-dotenv
+httpx
+beautifulsoup4
