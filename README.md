@@ -75,4 +75,3 @@ You can also pass a custom goal as a command-line argument:
 ```bash
 python main.py "Find the latest AI tools for research and summarize the top 5 options"
 ```
-# QueryScout
